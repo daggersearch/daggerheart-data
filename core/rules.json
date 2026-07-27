@@ -140,6 +140,48 @@
     ]
   },
   {
+    "id": "core_rule_hope_and_fear",
+    "name": { "en-US": "Hope & Fear" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "Hope and Fear are metacurrencies representing the cosmic forces that shape the story at your table. Hope powers PC abilities and features, while Fear powers the abilities of the GM and the adversaries and environments they control."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "HOPE - Every PC starts with 2 Hope at character creation and can hold a maximum of 6 Hope at one time. Hope carries over between sessions. Players can spend Hope to:"
+        }
+      },
+      {
+        "list": [
+          {
+            "en-US": "Help an Ally - roll an advantage die for an ally who is making an action roll."
+          },
+          {
+            "en-US": "Utilize an Experience - spend 1 Hope per Experience to add its modifier to a relevant roll; you can spend multiple Hope to utilize multiple Experiences."
+          },
+          {
+            "en-US": "Initiate a Tag Team Roll - spend 3 Hope to combine your action roll with another PC's."
+          },
+          {
+            "en-US": "Activate a Hope Feature - spend the feature's listed cost (class Hope Features cost 3 Hope) to use it."
+          }
+        ]
+      },
+      {
+        "paragraph": {
+          "en-US": "FEAR - The GM starts a campaign with 1 Fear per PC in the party and can have up to 12 Fear at one time. Fear carries over between sessions. The GM gains Fear whenever a player rolls with Fear, and whenever the party takes a short or long rest."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "The GM can spend Fear at any time to make or enhance a GM move, to use a Fear Feature, to spotlight additional adversaries, or to end a temporary spell effect."
+        }
+      }
+    ]
+  },
+  {
     "id": "core_rule_activate_hope_feature",
     "name": { "en-US": "Activate a Hope Feature" },
     "description": [
@@ -172,7 +214,23 @@
     "description": [
       {
         "paragraph": {
-          "en-US": "After a successful attack or damaging spell, you roll damage dice equal to your Proficiency using the weapon or feature's listed damage dice. Add any flat modifiers listed on the weapon or feature, as well as bonuses from critical success or other effects. When you deal critical damage, double the total result of your damage dice before adding modifiers."
+          "en-US": "After a successful attack or damaging spell, you roll damage dice equal to your Proficiency using the weapon or feature's listed damage dice, then add any flat modifiers listed on the weapon or feature as well as bonuses from other effects. On a critical success, see Critical Damage."
+        }
+      }
+    ]
+  },
+  {
+    "id": "core_rule_critical_damage",
+    "name": { "en-US": "Critical Damage" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "When you get a Critical Success (matching values on your Duality Dice) on an attack roll, you deal extra damage: make the damage roll as usual, then add the maximum possible result of the damage dice to the final total."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "For example, an attack that would normally deal 2d8+1 damage deals 2d8+1+16 damage on a critical success."
         }
       }
     ]
@@ -224,6 +282,109 @@
     ]
   },
   {
+    "id": "core_rule_hit_points_damage_thresholds",
+    "name": { "en-US": "Hit Points & Damage Thresholds" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "Hit Points (HP) represent a character's ability to withstand physical injury. A PC's damage thresholds are calculated by adding their level to the listed damage thresholds of their equipped armor; while unarmored, a PC's Major threshold is equal to their level and their Severe threshold is equal to twice their level."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "When a character takes damage, they mark HP based on where the final damage falls relative to their damage thresholds:"
+        }
+      },
+      {
+        "list": [
+          { "en-US": "Below the Major threshold - mark 1 HP." },
+          {
+            "en-US": "At or above the Major threshold but below the Severe threshold - mark 2 HP."
+          },
+          { "en-US": "At or above the Severe threshold - mark 3 HP." },
+          {
+            "en-US": "If incoming damage is reduced to 0 or less, no HP is marked."
+          }
+        ]
+      },
+      {
+        "paragraph": {
+          "en-US": "When you take damage, you can mark one Armor Slot to reduce the severity of the damage by one threshold (Severe to Major, Major to Minor, Minor to Nothing). A character with an Armor Score of 0 can't mark Armor Slots."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "A PC's starting HP is based on their class. Characters can gain additional HP slots through advancements, features, and other effects, to a maximum of 12, and can clear HP by taking downtime moves or by activating relevant special abilities or effects."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "When a character marks their last Hit Point, they fall and must make a death move."
+        }
+      }
+    ]
+  },
+  {
+    "id": "core_rule_stress",
+    "name": { "en-US": "Stress" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "Stress represents how much mental, physical, and emotional strain a character can endure. All classes start with 6 Stress slots, and can increase this to a maximum of 12 as they level up."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "Some special abilities or effects require the activating character to mark Stress, and the GM can require a PC to mark Stress as a GM move or to represent the cost, complication, or consequence of an action roll."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "When a character must mark 1 or more Stress but can't, they mark 1 HP instead. A character can't use a move that requires them to mark Stress if all of their Stress is already marked."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "When a character marks their last Stress, they become Vulnerable until they clear at least 1 Stress. PCs can clear Stress by taking downtime moves."
+        }
+      }
+    ]
+  },
+  {
+    "id": "core_rule_death_move",
+    "name": { "en-US": "Death Move" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "When a PC marks their last Hit Point, they fall and must make a death move by choosing one of the following options:"
+        }
+      },
+      {
+        "list": [
+          {
+            "en-US": "Blaze of Glory - your character embraces death and goes out in a blaze of glory. Take one final action; it automatically critically succeeds (with GM approval), then you cross through the veil of death."
+          },
+          {
+            "en-US": "Avoid Death - your character avoids death and faces the consequences. They temporarily drop unconscious and can't move, act, or be targeted by an attack, while the GM works with you to describe how the situation worsens. They return to consciousness when an ally clears 1 or more of their marked Hit Points, or when the party finishes a long rest."
+          },
+          {
+            "en-US": "Risk It All - roll your Duality Dice. If the Hope Die is higher, your character stays on their feet and clears a number of Hit Points or Stress equal to the value of the Hope Die (you can divide the value between Hit Points and Stress however you'd prefer). If the Fear Die is higher, your character crosses through the veil of death. If the Duality Dice show matching results, your character stays up and clears all Hit Points and Stress."
+          }
+        ]
+      },
+      {
+        "paragraph": {
+          "en-US": "After choosing Avoid Death, roll your Hope Die. If its value is equal to or less than your character's level, you gain a scar: permanently cross out a Hope slot and work with the GM to determine its lasting narrative impact. If you ever cross out your last Hope slot, your character's journey ends."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "If your character dies, work with the GM before the next session to create a new character at the current level of the rest of the party."
+        }
+      }
+    ]
+  },
+  {
     "id": "core_rule_conditions_restrained_vulnerable",
     "name": { "en-US": "Conditions - Restrained & Vulnerable" },
     "description": [
@@ -245,19 +406,48 @@
     ]
   },
   {
+    "id": "core_rule_conditions_hidden",
+    "name": { "en-US": "Conditions - Hidden" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "HIDDEN - While you're out of sight from all enemies and they don't otherwise know your location, you gain the Hidden condition. Any rolls made against a Hidden creature have disadvantage."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "You stop being Hidden after an adversary moves to where they would see you, you move into their line of sight, or you make an attack."
+        }
+      }
+    ]
+  },
+  {
     "id": "core_rule_range_bands",
     "name": { "en-US": "Range Bands" },
     "description": [
       {
+        "paragraph": {
+          "en-US": "Range is measured from the source of an effect, such as the attacker or spellcaster, to the target or object of an effect. A weapon, spell, ability, item, or other effect's stated range is a maximum range; unless otherwise noted, it can be used at closer distances."
+        }
+      },
+      {
         "list": [
-          { "en-US": "Close - Everything within roughly a stone's throw." },
+          { "en-US": "Melee - Close enough to touch, up to a few feet away." },
           {
-            "en-US": "Very Close - Within arm's reach—Melee attacks can always reach."
+            "en-US": "Very Close - Close enough to see fine details, about 5-10 feet away."
           },
           {
-            "en-US": "Far - Everything within shouting distance but beyond a stone's throw."
+            "en-US": "Close - Close enough to see prominent details, about 10-30 feet away."
           },
-          { "en-US": "Very Far - Anything beyond communication distance." }
+          {
+            "en-US": "Far - Close enough to see very little detail, about 30-100 feet away."
+          },
+          {
+            "en-US": "Very Far - Too far to make out any details, about 100-300 feet away."
+          },
+          {
+            "en-US": "Out of Range - Anything beyond a character's Very Far range; usually can't be targeted."
+          }
         ]
       }
     ]
@@ -278,6 +468,87 @@
           {
             "en-US": "Total Cover - cannot be targeted by ranged attacks until you move or the cover is removed."
           }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "core_rule_downtime",
+    "name": { "en-US": "Downtime" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "Between conflicts, the party can take a rest to recover expended resources and deepen their bonds. During a rest, each PC can make up to two downtime moves (players can choose the same move twice)."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "When the party rests, they must choose between a short rest and a long rest. If a party takes three short rests in a row, their next rest must be a long rest."
+        }
+      },
+      {
+        "paragraph": {
+          "en-US": "SHORT REST - lasts about an hour in-world; the GM gains 1d4 Fear. Each player can move domain cards between their loadout and vault for free, then choose two downtime moves:"
+        }
+      },
+      {
+        "list": [
+          {
+            "en-US": "Tend to Wounds - clear 1d4+Tier Hit Points for yourself or an ally."
+          },
+          { "en-US": "Clear Stress - clear 1d4+Tier Stress." },
+          {
+            "en-US": "Repair Armor - clear 1d4+Tier Armor Slots from your or an ally's armor."
+          },
+          {
+            "en-US": "Prepare - describe how you prepare for the path ahead, then gain a Hope (gain 2 Hope each if you Prepare together with one or more party members)."
+          }
+        ]
+      },
+      {
+        "paragraph": {
+          "en-US": "LONG REST - the characters make camp and rest for several in-game hours; the GM gains 1d4 Fear plus the number of PCs in the party and can advance a long-term countdown of their choice. Each player can move domain cards between their loadout and vault for free, then choose two downtime moves:"
+        }
+      },
+      {
+        "list": [
+          {
+            "en-US": "Tend to All Wounds - clear all Hit Points for yourself or an ally."
+          },
+          { "en-US": "Clear All Stress - clear all Stress." },
+          {
+            "en-US": "Repair All Armor - clear all Armor Slots from your or an ally's armor."
+          },
+          { "en-US": "Prepare - as above." },
+          {
+            "en-US": "Work on a Project - with GM approval, pursue a long-term project; the first time you start a project assign it a countdown, then advance it each time you take this move on that project."
+          }
+        ]
+      },
+      {
+        "paragraph": {
+          "en-US": "If a short rest is interrupted, the characters don't gain its benefits. If a long rest is interrupted, the characters only gain the benefits of a short rest."
+        }
+      }
+    ]
+  },
+  {
+    "id": "core_rule_traits",
+    "name": { "en-US": "Traits" },
+    "description": [
+      {
+        "paragraph": {
+          "en-US": "A PC's six character traits describe the things they're able to do and which actions they're more (or less) likely to succeed at when making moves. When you make an action roll, you add the modifier of the trait that best fits the fictional action being attempted."
+        }
+      },
+      {
+        "list": [
+          { "en-US": "Agility - use it to Sprint, Leap, Maneuver, etc." },
+          { "en-US": "Strength - use it to Lift, Smash, Grapple, etc." },
+          { "en-US": "Finesse - use it to Control, Hide, Tinker, etc." },
+          { "en-US": "Instinct - use it to Perceive, Sense, Navigate, etc." },
+          { "en-US": "Presence - use it to Charm, Perform, Deceive, etc." },
+          { "en-US": "Knowledge - use it to Recall, Analyze, Comprehend, etc." }
         ]
       }
     ]
