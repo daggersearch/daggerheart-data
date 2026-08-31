@@ -1,0 +1,5 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://daggersearch.com/schemas/common/weapon-trait.schema.json",
+  "anyOf": [{ "$ref": "./trait.schema.json" }, { "const": "SPELLCAST" }]
+}
