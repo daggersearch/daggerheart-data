@@ -10,7 +10,7 @@
       "enum": ["PRIMARY_PHYSICAL", "PRIMARY_MAGIC", "SECONDARY"]
     },
     "tier": { "$ref": "./tier.schema.json" },
-    "trait": { "$ref": "./trait.schema.json" },
+    "trait": { "$ref": "./weapon-trait.schema.json" },
     "range": { "$ref": "./range.schema.json" },
     "damage": { "$ref": "./damage.schema.json" },
     "burden": { "$ref": "./burden.schema.json" },

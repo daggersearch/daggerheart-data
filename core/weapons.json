@@ -3226,5 +3226,221 @@
         ]
       }
     ]
+  },
+  {
+    "id": "core_weapon_light_frame_wheelchair",
+    "name": { "en-US": "Light-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 1,
+    "trait": "AGILITY",
+    "range": "MELEE",
+    "damage": { "dice": "D8", "type": "PHYSICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Quick" },
+        "description": [
+          {
+            "paragraph": {
+              "en-US": "When you make an attack, you can mark a Stress to target another creature within range."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_improved_light_frame_wheelchair",
+    "name": { "en-US": "Improved Light-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 2,
+    "trait": "AGILITY",
+    "range": "MELEE",
+    "damage": { "dice": "D8", "modifier": 3, "type": "PHYSICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Quick" },
+        "description": [
+          {
+            "paragraph": {
+              "en-US": "When you make an attack, you can mark a Stress to target another creature within range."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_advanced_light_frame_wheelchair",
+    "name": { "en-US": "Advanced Light-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 3,
+    "trait": "AGILITY",
+    "range": "MELEE",
+    "damage": { "dice": "D8", "modifier": 6, "type": "PHYSICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Quick" },
+        "description": [
+          {
+            "paragraph": {
+              "en-US": "When you make an attack, you can mark a Stress to target another creature within range."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_legendary_light_frame_wheelchair",
+    "name": { "en-US": "Legendary Light-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 4,
+    "trait": "AGILITY",
+    "range": "MELEE",
+    "damage": { "dice": "D8", "modifier": 9, "type": "PHYSICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Quick" },
+        "description": [
+          {
+            "paragraph": {
+              "en-US": "When you make an attack, you can mark a Stress to target another creature within range."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_heavy_frame_wheelchair",
+    "name": { "en-US": "Heavy-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 1,
+    "trait": "STRENGTH",
+    "range": "MELEE",
+    "damage": { "dice": "D12", "modifier": 3, "type": "PHYSICAL" },
+    "burden": "TWO_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Heavy" },
+        "description": [{ "paragraph": { "en-US": "-1 to Evasion" } }]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_improved_heavy_frame_wheelchair",
+    "name": { "en-US": "Improved Heavy-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 2,
+    "trait": "STRENGTH",
+    "range": "MELEE",
+    "damage": { "dice": "D12", "modifier": 6, "type": "PHYSICAL" },
+    "burden": "TWO_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Heavy" },
+        "description": [{ "paragraph": { "en-US": "-1 to Evasion" } }]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_advanced_heavy_frame_wheelchair",
+    "name": { "en-US": "Advanced Heavy-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 3,
+    "trait": "STRENGTH",
+    "range": "MELEE",
+    "damage": { "dice": "D12", "modifier": 9, "type": "PHYSICAL" },
+    "burden": "TWO_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Heavy" },
+        "description": [{ "paragraph": { "en-US": "-1 to Evasion" } }]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_legendary_heavy_frame_wheelchair",
+    "name": { "en-US": "Legendary Heavy-Frame Wheelchair" },
+    "type": "PRIMARY_PHYSICAL",
+    "tier": 4,
+    "trait": "STRENGTH",
+    "range": "MELEE",
+    "damage": { "dice": "D12", "modifier": 12, "type": "PHYSICAL" },
+    "burden": "TWO_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Heavy" },
+        "description": [{ "paragraph": { "en-US": "-1 to Evasion" } }]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_arcane_frame_wheelchair",
+    "name": { "en-US": "Arcane-Frame Wheelchair" },
+    "type": "PRIMARY_MAGIC",
+    "tier": 1,
+    "trait": "SPELLCAST",
+    "range": "FAR",
+    "damage": { "dice": "D6", "type": "MAGICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Reliable" },
+        "description": [{ "paragraph": { "en-US": "+1 to attack rolls" } }]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_improved_arcane_frame_wheelchair",
+    "name": { "en-US": "Improved Arcane-Frame Wheelchair" },
+    "type": "PRIMARY_MAGIC",
+    "tier": 2,
+    "trait": "SPELLCAST",
+    "range": "FAR",
+    "damage": { "dice": "D6", "modifier": 3, "type": "MAGICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Reliable" },
+        "description": [{ "paragraph": { "en-US": "+1 to attack rolls" } }]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_advanced_arcane_frame_wheelchair",
+    "name": { "en-US": "Advanced Arcane-Frame Wheelchair" },
+    "type": "PRIMARY_MAGIC",
+    "tier": 3,
+    "trait": "SPELLCAST",
+    "range": "FAR",
+    "damage": { "dice": "D6", "modifier": 6, "type": "MAGICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Reliable" },
+        "description": [{ "paragraph": { "en-US": "+1 to attack rolls" } }]
+      }
+    ]
+  },
+  {
+    "id": "core_weapon_legendary_arcane_frame_wheelchair",
+    "name": { "en-US": "Legendary Arcane-Frame Wheelchair" },
+    "type": "PRIMARY_MAGIC",
+    "tier": 4,
+    "trait": "SPELLCAST",
+    "range": "FAR",
+    "damage": { "dice": "D6", "modifier": 9, "type": "MAGICAL" },
+    "burden": "ONE_HANDED",
+    "features": [
+      {
+        "name": { "en-US": "Reliable" },
+        "description": [{ "paragraph": { "en-US": "+1 to attack rolls" } }]
+      }
+    ]
   }
 ]
